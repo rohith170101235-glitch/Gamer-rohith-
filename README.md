@@ -1,0 +1,13 @@
+index.html
+package.json
+postcss.config.js
+tailwind.config.js
+vite.config.js
+/src/main.jsx
+/src/App.jsx
+/src/index.css
+/src/components/Navbar.jsx
+/src/components/Footer.jsx
+/src/pages/Home.jsx
+/src/pages/Marketplace.jsx
+/src/pages/Contact.jsx
